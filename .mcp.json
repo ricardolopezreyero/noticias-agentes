@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "noticias": {
+      "type": "http",
+      "url": "https://noticias.capitaltorreon.com/mcp"
+    }
+  }
+}

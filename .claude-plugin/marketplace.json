@@ -1,0 +1,12 @@
+{
+  "name": "capitaltorreon",
+  "owner": { "name": "Ricardo López Reyero", "url": "https://noticias.capitaltorreon.com" },
+  "metadata": { "description": "News and science in Spanish for AI agents" },
+  "plugins": [
+    {
+      "name": "noticias-capitaltorreon",
+      "source": "./",
+      "description": "World news from 3,000+ outlets and science papers, explained in Spanish. Free, no key."
+    }
+  ]
+}
