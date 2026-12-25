@@ -33,6 +33,18 @@ claude plugin marketplace add ricardolopezreyero/noticias-agentes
 claude plugin install noticias-capitaltorreon@capitaltorreon
 ```
 
+Gemini CLI:
+
+```bash
+gemini extensions install https://github.com/ricardolopezreyero/noticias-agentes
+```
+
+Skill only / Solo el skill:
+
+```bash
+npx skills add ricardolopezreyero/noticias-agentes
+```
+
 Small context? Use `https://noticias.capitaltorreon.com/mcp?ligero`, with the seven main tools.
 
 ## Or just GET / O una sola llamada

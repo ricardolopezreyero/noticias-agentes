@@ -1,0 +1,11 @@
+{
+  "name": "noticias-capitaltorreon",
+  "version": "1.0.0",
+  "description": "World news from 3,000+ outlets and science papers, explained in Spanish. Full stories with timelines, where outlets differ, and an agenda of what is coming. Free, no key.",
+  "mcpServers": {
+    "noticias": {
+      "httpUrl": "https://noticias.capitaltorreon.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
