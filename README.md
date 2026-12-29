@@ -1,6 +1,8 @@
 <!-- RLR · Ricardo López Reyero -->
 # Noticias CapitalTorreon para agentes · News in Spanish for AI agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ricardolopezreyero-noticias-agentes-9f13ec57/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ricardolopezreyero-noticias-agentes-9f13ec57)
+
 **En vivo / Live: [noticias.capitaltorreon.com](https://noticias.capitaltorreon.com)** · [Para IA / For agents](https://noticias.capitaltorreon.com/agentes) · [OpenAPI](https://noticias.capitaltorreon.com/openapi.json) · [llms.txt](https://noticias.capitaltorreon.com/llms.txt)
 
 World news from 3,000+ outlets and science papers, explained in Spanish. Full stories with their timeline, the points where outlets differ, an agenda of what is coming, and open data on unicorns and funding rounds. Free, no key. The only condition is naming the source with its link.
